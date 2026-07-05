@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+.font-display {
+  font-family: "Tajawal", sans-serif;
+}
